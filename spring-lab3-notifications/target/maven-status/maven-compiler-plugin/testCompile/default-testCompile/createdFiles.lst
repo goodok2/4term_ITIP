@@ -1,0 +1,5 @@
+org\example\springlab3notifications\ApplicationTests.class
+org\example\service\UserServiceTest.class
+org\example\service\NotificationServiceExceptionTest.class
+org\example\controller\UserControllerTest.class
+org\example\service\NotificationServiceTest.class
